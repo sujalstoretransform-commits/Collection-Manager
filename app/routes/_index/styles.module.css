@@ -1,0 +1,84 @@
+.index {
+  align-items: center;
+  background: #f6f6f7;
+  display: flex;
+  justify-content: center;
+  min-height: 100%;
+  padding: 3rem 1.5rem;
+  width: 100%;
+}
+
+.content {
+  background: #fff;
+  border: 1px solid #e1e3e5;
+  border-radius: 1rem;
+  display: grid;
+  gap: 1.25rem;
+  max-width: 52rem;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  width: 100%;
+}
+
+.eyebrow {
+  color: #5c5f62;
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.heading {
+  color: #202223;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0;
+  max-width: 15ch;
+}
+
+.text {
+  color: #5c5f62;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 42rem;
+}
+
+.list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0 0;
+}
+
+.list > li {
+  align-content: start;
+  border-top: 2px solid #008060;
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 1rem;
+}
+
+.list strong {
+  color: #202223;
+}
+
+.list span,
+.note {
+  color: #5c5f62;
+  line-height: 1.5;
+}
+
+.note {
+  border-top: 1px solid #e1e3e5;
+  margin: 0;
+  padding-top: 1.25rem;
+}
+
+@media (max-width: 42rem) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}
